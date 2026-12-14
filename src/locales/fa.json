@@ -2729,5 +2729,18 @@
   "settings.voice.parakeetCredit": "از NVIDIA، CC BY 4.0",
   "settings.voice.retry": "تلاش دوباره",
   "chat.pinThread": "سنجاق کردن رشته",
-  "chat.unpinThread": "برداشتن سنجاق رشته"
+  "chat.unpinThread": "برداشتن سنجاق رشته",
+  "point.recording.chip": "ضبط {time}",
+  "point.recording.steps": "مراحل: {count}",
+  "point.recording.removeStep": "حذف مرحلهٔ {label} در {time}",
+  "point.recording.noSteps": "هیچ مرحله‌ای ضبط نشد",
+  "point.recording.step.click": "روی {what} کلیک شد",
+  "point.recording.step.clickHere": "اینجا کلیک شد",
+  "point.recording.step.type": "{what} تایپ شد",
+  "point.recording.step.key": "{what} فشرده شد",
+  "point.recording.step.scroll": "پیمایش شد",
+  "point.recording.step.app": "به {what} رفت",
+  "point.recording.step.point": "به {what} اشاره شد",
+  "point.recording.step.pointHere": "به اینجا اشاره شد",
+  "native.point.stopRecording": "توقف"
 }

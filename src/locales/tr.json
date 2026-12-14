@@ -7048,5 +7048,18 @@
   "settings.voice.languagesMany": "yaklaşık 100 dil",
   "settings.voice.languagesEuropean": "25 Avrupa dili",
   "settings.voice.parakeetCredit": "NVIDIA'dan, CC BY 4.0",
-  "settings.voice.retry": "Yeniden dene"
+  "settings.voice.retry": "Yeniden dene",
+  "point.recording.chip": "Kayıt {time}",
+  "point.recording.steps": "Adımlar: {count}",
+  "point.recording.removeStep": "{time} anındaki {label} adımını kaldır",
+  "point.recording.noSteps": "Kaydedilen adım yok",
+  "point.recording.step.click": "{what} tıklandı",
+  "point.recording.step.clickHere": "Buraya tıklandı",
+  "point.recording.step.type": "{what} yazıldı",
+  "point.recording.step.key": "{what} basıldı",
+  "point.recording.step.scroll": "Kaydırıldı",
+  "point.recording.step.app": "{what} uygulamasına geçildi",
+  "point.recording.step.point": "{what} gösterildi",
+  "point.recording.step.pointHere": "Burası gösterildi",
+  "native.point.stopRecording": "Durdur"
 }

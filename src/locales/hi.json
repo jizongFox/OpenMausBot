@@ -4835,5 +4835,18 @@
   "settings.voice.languagesMany": "लगभग 100 भाषाएँ",
   "settings.voice.languagesEuropean": "25 यूरोपीय भाषाएँ",
   "settings.voice.parakeetCredit": "NVIDIA द्वारा, CC BY 4.0",
-  "settings.voice.retry": "फिर कोशिश करें"
+  "settings.voice.retry": "फिर कोशिश करें",
+  "point.recording.chip": "रिकॉर्डिंग {time}",
+  "point.recording.steps": "चरण: {count}",
+  "point.recording.removeStep": "{time} पर चरण {label} हटाएँ",
+  "point.recording.noSteps": "कोई चरण रिकॉर्ड नहीं हुआ",
+  "point.recording.step.click": "{what} पर क्लिक किया",
+  "point.recording.step.clickHere": "यहाँ क्लिक किया",
+  "point.recording.step.type": "{what} टाइप किया",
+  "point.recording.step.key": "{what} दबाया",
+  "point.recording.step.scroll": "स्क्रॉल किया",
+  "point.recording.step.app": "{what} पर गए",
+  "point.recording.step.point": "{what} की ओर इशारा किया",
+  "point.recording.step.pointHere": "यहाँ इशारा किया",
+  "native.point.stopRecording": "रोकें"
 }
